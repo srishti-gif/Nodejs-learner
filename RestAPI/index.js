@@ -122,5 +122,5 @@ app.patch("api/users/:id", (err, res) => {
 
 // server start
 app.listen(PORT, () => {
-  console.log(`✅ Server started at http://localhost:${PORT}`);
+  console.log(`Server started at http://localhost:${PORT}`);
 });
