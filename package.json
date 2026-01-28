@@ -1,0 +1,16 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "RestAPI": "node RestAPI/index.js",
+    "Day-12": "node Day-12/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
